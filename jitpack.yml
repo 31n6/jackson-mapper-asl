@@ -1,0 +1,4 @@
+jdk:
+  - openjdk8
+install:
+  - mvn install:install-file -Dfile=jackson-mapper-asl-1.9.14-MULE-002.jar -DgroupId=$GROUP -DartifactId=$ARTIFACT -Dversion=$VERSION -Dpackaging=jar -DgeneratePom=true
